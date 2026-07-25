@@ -1,0 +1,39 @@
+PUTTING "THE SITTERWISE STORY" ONLINE  (about 2 minutes, free)
+
+This folder is a complete little website. It's one self-contained page —
+index.html — with all the photos baked inside it. Nothing to build, no
+server, nothing uploads anywhere.
+
+--------------------------------------------------------------------
+FIRST TIME — put it online
+--------------------------------------------------------------------
+1. Go to  https://app.netlify.com/drop   (sign in — same account you use
+   for Tag Fairy).
+2. Drag this whole "sitterwise-story" folder onto the page.
+3. Netlify gives you a link like  something-random.netlify.app
+   Open it — because the page is named index.html, the bare link shows
+   the story right away (nothing to add after the address).
+
+--------------------------------------------------------------------
+MAKE THE LINK NICE  (optional, in Netlify's site settings)
+--------------------------------------------------------------------
+• "Change site name" -> pick something like  sitterwisestory.netlify.app
+• Or "Domain management" -> connect a domain/subdomain you own, e.g.
+  story.sitterwise.com  or  sitterwisestory.com
+
+--------------------------------------------------------------------
+UPDATE IT LATER  (when we add or change scenes)
+--------------------------------------------------------------------
+In Netlify: open your site -> "Deploys" -> drag this folder onto the
+deploys page again. The link stays the same.
+
+--------------------------------------------------------------------
+HOW TO USE IT
+--------------------------------------------------------------------
+• In the interview: open the link full-screen on your laptop. Arrow keys
+  or the on-screen controls move between scenes; the "Pace" button
+  (top-right) sets how fast it auto-advances.
+• After the interview: text or email the same link as a leave-behind so
+  candidates can re-read the four job types on their own time.
+• No internet at the interview? Double-click index.html — it runs
+  straight from your computer, photos and all.
