@@ -698,6 +698,14 @@ const scenes = [
   },
   {
     era:'era-navy', year:'',
+    storyContinues:true,
+    kicker:'The next chapter',
+    headline:'The story <em>continues.</em>',
+    body:'Every chapter of Sitterwise started the same way — one caregiver who cared a little more than they had to. Forty years on, we’re still writing it. However today unfolds, thank you for stepping into the story with us — the next page is just ahead.',
+    note:'To be continued'
+  },
+  {
+    era:'era-navy', year:'',
     verse:'\u201CUnless the Lord builds the house, the builders labor in vain.\u201D',
     verseRef:'Psalm 127:1'
   },
@@ -740,6 +748,13 @@ scenes.forEach((s,i)=>{
       <h1 class="headline">${s.headline}</h1>
       <div class="job-glance">${glance}</div>
       <p class="body">${s.body}</p>
+    `;
+  } else if(s.storyContinues){
+    inner = `
+      <div class="kicker">${s.kicker}</div>
+      <h1 class="headline">${s.headline}</h1>
+      <p class="body">${s.body}</p>
+      <div class="tagline-final">${s.note}</div>
     `;
   } else if(s.hotelMap){
     const dots = HOTELS.map((ht,i)=>`<circle class="map-dot map-wave-${ht.w}" cx="${ht.x}" cy="${ht.y}" r="9" style="--di:${i}"></circle>`).join('');
